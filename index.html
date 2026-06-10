@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f3ee">
+    <title>다른 사람들이 보는 나의 이미지 | Mirror Persona</title>
+    <meta name="description" content="내가 올린 말과 사람들이 남긴 반응 사이에서 보이는 이미지를 읽어냅니다.">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar" aria-label="서비스 헤더">
+        <a class="brand-mark" href="#start" aria-label="Mirror Persona 홈">
+          <span class="brand-dot"></span>
+          <span>Mirror Persona</span>
+        </a>
+        <nav class="top-actions" aria-label="빠른 이동">
+          <a href="#report">리포트</a>
+          <a href="#pricing">가격</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="start">
+          <div class="hero-copy">
+            <span class="eyebrow">외부 이미지 해석</span>
+            <h1>다른 사람들이 보는 나의 이미지</h1>
+            <p>내가 생각한 나와 남들이 느끼는 나 사이의 거울.</p>
+            <form class="analysis-form" id="analysisForm">
+              <label for="handleInput">Instagram ID</label>
+              <div class="input-row">
+                <span>@</span>
+                <input id="handleInput" name="handle" type="text" inputmode="text" autocomplete="off" placeholder="your.id" minlength="2" required>
+                <button type="submit">분석 시작</button>
+              </div>
+            </form>
+            <div class="quick-stats" aria-label="분석 범위">
+              <span>댓글</span>
+              <span>DM</span>
+              <span>멘션</span>
+              <span>인사이트</span>
+            </div>
+          </div>
+
+          <div class="visual-stage" aria-label="분석 시각화">
+            <div class="device-frame">
+              <canvas id="analysisCanvas" width="520" height="520"></canvas>
+              <div class="metric-tile">
+                <span>이미지 선명도</span>
+                <strong>91%</strong>
+              </div>
+              <div class="feed-strip">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="analysis-panel" id="analysisPanel" aria-live="polite">
+          <div class="analysis-head">
+            <span class="eyebrow">LIVE ANALYSIS</span>
+            <h2 id="analysisTitle">계정 신호를 읽는 중</h2>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-bar"><span id="progressBar"></span></div>
+            <strong id="progressText">0%</strong>
+          </div>
+          <div class="scan-grid" id="scanGrid">
+            <div>프로필 공개 신호 확인</div>
+            <div>최근 게시물 반응 정렬</div>
+            <div>댓글 어조 분류</div>
+            <div>DM/멘션 교차 신호 계산</div>
+            <div>관계 패턴 모델링</div>
+            <div>리포트 카드 생성</div>
+          </div>
+        </section>
+
+        <section class="report-section" id="report">
+          <div class="report-summary">
+            <span class="eyebrow">RESULT</span>
+            <h2 id="reportTitle">사람들은 당신을 편하지만 쉽게 읽히지 않는 사람으로 봅니다</h2>
+            <p id="reportBody">따뜻한 반응이 많지만, 동시에 설명하지 않는 부분이 남아 있어 묘한 거리감도 함께 느껴집니다.</p>
+            <div class="tag-row">
+              <span>편안함</span>
+              <span>신비감</span>
+              <span>은근한 거리</span>
+              <span>감성형</span>
+            </div>
+          </div>
+
+          <div class="result-grid">
+            
+            <article class="result-card">
+              <span>첫인상</span>
+              <h3>말 걸기 쉬운 사람</h3>
+              <p>계정 전체의 톤이 공격적이지 않고 부드럽게 열려 있습니다.</p>
+            </article>
+
+            <article class="result-card">
+              <span>두 번째 인상</span>
+              <h3>조금은 알 수 없는 사람</h3>
+              <p>감정을 다 보여주기보다 일부만 남겨두는 습관이 보입니다.</p>
+            </article>
+
+            <article class="result-card">
+              <span>오해 가능성</span>
+              <h3>무심해 보일 때가 있음</h3>
+              <p>짧은 답변과 낮은 표현 빈도가 차갑게 읽힐 수 있습니다.</p>
+            </article>
+          </div>
+
+          <div class="signal-board">
+            <h3>분석에 반영된 신호</h3>
+            <ul>
+              <li>댓글의 감정 톤을 이미지 단어로 변환</li>
+              <li>캡션의 자기표현 밀도 분석</li>
+              <li>반응이 큰 게시물의 분위기 추출</li>
+              <li>반복되는 타인의 호칭 패턴 확인</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="pricing-panel" id="pricing">
+          <div>
+            <span class="eyebrow">UNLOCK</span>
+            <h2>전체 리포트 열기</h2>
+            <p>무료 결과는 핵심만 보여주고, 유료 리포트에서 후보, 근거, 변화, 공유 카드까지 확장합니다.</p>
+          </div>
+          <div class="price-card">
+            <span>오늘의 리포트</span>
+            <strong>단건 4,900원</strong>
+            <button id="copyButton" type="button">결과 문구 복사</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script>window.SERVICE_CONFIG = {"title":"다른 사람들이 보는 나의 이미지","brand":"Mirror Persona","label":"외부 이미지 해석","subtitle":"내가 올린 말과 사람들이 남긴 반응 사이에서 보이는 이미지를 읽어냅니다.","hook":"내가 생각한 나와 남들이 느끼는 나 사이의 거울.","motif":"mirror","primaryMetric":"이미지 선명도","primaryValue":"91","scoreUnit":"%","resultTitle":"사람들은 당신을 편하지만 쉽게 읽히지 않는 사람으로 봅니다","resultBody":"따뜻한 반응이 많지만, 동시에 설명하지 않는 부분이 남아 있어 묘한 거리감도 함께 느껴집니다.","tags":["편안함","신비감","은근한 거리","감성형"],"signals":["댓글의 감정 톤을 이미지 단어로 변환","캡션의 자기표현 밀도 분석","반응이 큰 게시물의 분위기 추출","반복되는 타인의 호칭 패턴 확인"],"cards":[["첫인상","말 걸기 쉬운 사람","계정 전체의 톤이 공격적이지 않고 부드럽게 열려 있습니다."],["두 번째 인상","조금은 알 수 없는 사람","감정을 다 보여주기보다 일부만 남겨두는 습관이 보입니다."],["오해 가능성","무심해 보일 때가 있음","짧은 답변과 낮은 표현 빈도가 차갑게 읽힐 수 있습니다."]]};</script>
+    <script src="./script.js"></script>
+  </body>
+</html>
